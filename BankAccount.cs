@@ -34,7 +34,7 @@ public class BankAccount
     {
         if (amount <= 0)
         {
-            throw new ArgumentOutOfRangeException(nameof(amount), "Amount if deposit must be positive");
+            throw new ArgumentOutOfRangeException(nameof(amount), "Amount of deposit must be positive");
         }
         var deposit = new Transaction(amount, date, note);
         _allTransactions.Add(deposit);
