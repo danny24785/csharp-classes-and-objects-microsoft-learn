@@ -6,6 +6,18 @@ account.MakeWithdrawal(500, DateTime.Now, "Rent Payment");
 Console.WriteLine(account.Balance);
 account.MakeDeposit(100, DateTime.Now, "Friend paid me back");
 Console.WriteLine(account.Balance);
+Console.WriteLine(account.GetAccountHistory());
+
+// Test for a negative balance.
+try
+{
+    account.MakeWithdrawal(12500000, DateTime.Now, "Attempt to overdraw");
+}
+catch (InvalidOperationException e)
+{
+    Console.WriteLine("Exception caught trying to overdraw");
+    Console.WriteLine(e.ToString());
+}
 
 // Test that the initial balances must be positive.
 BankAccount invalidAccount;
