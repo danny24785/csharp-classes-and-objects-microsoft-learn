@@ -7,7 +7,7 @@ Een klein consolevoorbeeld om te oefenen met klassen en objecten in C#.
 Installeer de [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) en voer in de hoofdmap van de repository uit:
 
 ```sh
-dotnet run
+dotnet run --project ClassesAndObjects.csproj
 ```
 
 ## Wat laat het voorbeeld zien?
@@ -17,5 +17,6 @@ dotnet run
 - Met `new Person(...)` worden twee afzonderlijke **objecten** gemaakt.
 - `Name` is een **property** en `Greet()` is een **methode**.
 - Het wijzigen van de naam van het eerste object verandert de naam van het tweede object niet.
+- `BankAccount` laat stortingen, opnames en transactiegeschiedenis zien.
 
 Lees meer in de [Microsoft Learn-documentatie over objectgeoriënteerd programmeren in C#](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/).
