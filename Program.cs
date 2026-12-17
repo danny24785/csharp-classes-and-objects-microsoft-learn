@@ -1,4 +1,14 @@
-﻿using Classes;
+using Classes;
+
+Person firstPerson = new Person("Ada");
+Person secondPerson = new Person("Grace");
+
+firstPerson.Greet();
+secondPerson.Greet();
+
+firstPerson.Name = "Alan";
+firstPerson.Greet();
+secondPerson.Greet();
 
 var account = new BankAccount("Danny", 5000);
 Console.WriteLine($"Account {account.Number} was created for {account.Owner} with {account.Balance} initial balance");
@@ -31,3 +41,18 @@ catch (InvalidOperationException e)
 //     Console.WriteLine(e.ToString());
 //     return;
 // }
+
+class Person
+{
+    public string Name { get; set; }
+
+    public Person(string name)
+    {
+        Name = name;
+    }
+
+    public void Greet()
+    {
+        Console.WriteLine($"Hallo, ik ben {Name}.");
+    }
+}
