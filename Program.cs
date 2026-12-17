@@ -20,7 +20,7 @@ catch (InvalidOperationException e)
 }
 
 // Test that the initial balances must be positive.
-BankAccount invalidAccount;
+// BankAccount invalidAccount;
 // try
 // {
 //     invalidAccount = new BankAccount("invalid", -55);
